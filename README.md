@@ -12,7 +12,7 @@ One line for the moment the lights go out and the machines keep watch: the house
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (156 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (157 characters, one line, deterministic).
 
 ---
 
